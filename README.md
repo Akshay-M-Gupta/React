@@ -1,5 +1,8 @@
 # React Quiz App
 
+![Status](https://img.shields.io/badge/Status-Source%20Incomplete-blue) ![React](https://img.shields.io/badge/Tech-React-informational) ![JavaScript](https://img.shields.io/badge/Tech-JavaScript-informational) ![Bootstrap](https://img.shields.io/badge/Tech-Bootstrap-informational)
+
+[Repository](https://github.com/Akshay-M-Gupta/React) · [Issues](https://github.com/Akshay-M-Gupta/React/issues) · [Developer](https://github.com/Akshay-M-Gupta)
 A React learning project configured as `quiz-app`, with Bootstrap for user interface components and Create React App for local development and production builds.
 
 **Developer:** [Akshay](https://github.com/Akshay-M-Gupta)
@@ -73,3 +76,17 @@ Once the source is complete and the production build succeeds, deploy the genera
 ## Author
 
 Akshay Gupta · [GitHub profile](https://github.com/Akshay-M-Gupta)
+
+## Project goals
+
+A frontend quiz application for practicing React component development, state management, question navigation and Bootstrap-based interface design. These are intended goals, not verified implemented features.
+
+## Roadmap
+
+- Restore the React source and public assets.
+- Verify quiz navigation, answer selection and scoring.
+- Run the build and automated tests before publishing a demo.
+
+## Feedback
+
+[Report an issue or suggest an improvement](https://github.com/Akshay-M-Gupta/React/issues). Describe the affected component or configuration, expected result and relevant reproduction details.
