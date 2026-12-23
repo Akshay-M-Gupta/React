@@ -23,3 +23,9 @@ Open http://localhost:3000. Use `npm run build` for production and `CI=true npm 
 Production build and two scoring tests passed in the development environment. A publicly hosted demo has not been verified.
 
 Developer: [Akshay Gupta](https://github.com/Akshay-M-Gupta)
+
+## Working demo screenshot
+
+Captured from the locally running application.
+
+![Working project demo](docs/demo.png)
