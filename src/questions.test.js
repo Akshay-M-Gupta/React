@@ -1,0 +1,1 @@
+import {score,questions} from './questions';test('scores correct answers',()=>expect(score(Object.fromEntries(questions.map((q,i)=>[i,q.answer])))).toBe(questions.length));test('empty answers score zero',()=>expect(score({})).toBe(0));
