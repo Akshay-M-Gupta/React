@@ -1,5 +1,7 @@
 # React Quiz App — QuizLab
 
+[Repository](https://github.com/Akshay-M-Gupta/React) · [Live Demo](https://react-quiz-akshay.onrender.com/) · [Developer](https://github.com/Akshay-M-Gupta)
+
 A reconstructed React and Bootstrap learning project by Akshay Gupta. The original UI source was missing from the repository and its available history; this is a new working implementation, not a recovery of the previous design.
 
 ## Aim
@@ -20,7 +22,7 @@ Open http://localhost:3000. Use `npm run build` for production and `CI=true npm 
 - React state, Bootstrap and responsive styling
 
 ## Verification
-Production build and two scoring tests passed in the development environment. A publicly hosted demo has not been verified.
+Production build and two scoring tests passed in the development environment, and the static site is live on Render at https://react-quiz-akshay.onrender.com/.
 
 Developer: [Akshay Gupta](https://github.com/Akshay-M-Gupta)
 
